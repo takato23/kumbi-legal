@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Kumbi — Privacidad, Términos y Soporte | Privacy, Terms &amp; Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #F6F5F1;
+      --surface: #FFFFFF;
+      --ink: #121316;
+      --muted: #5C5F66;
+      --line: #E2DFD7;
+      --accent: #8A714C;
+      --pill-bg: #EDEAE2;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0C0D10;
+        --surface: #17191F;
+        --ink: #F6F5F1;
+        --muted: #A6A9B2;
+        --line: #282B34;
+        --accent: #D4BF96;
+        --pill-bg: #242730;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.6; }
+    main { max-width: 780px; margin: 0 auto; padding: 48px 22px 88px; }
+    .eyebrow { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(36px, 7vw, 52px); margin: 8px 0 12px; line-height: 1.05; }
+    p.lead { font-size: 18px; color: var(--muted); margin: 0 0 32px; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .card { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 24px; transition: transform 0.15s ease, border-color 0.15s ease; }
+    .card:hover, .card:focus-visible { border-color: var(--accent); transform: translateY(-2px); }
+    .card h2 { font-size: 20px; margin: 0 0 8px; }
+    .card p { font-size: 14px; color: var(--muted); margin: 0; }
+    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Kumbi · iOS &amp; iPhone Duo</div>
+    <h1>Centro Legal y Soporte</h1>
+    <p class="lead">Tu armario real convertido en decisiones diarias, primero en tu iPhone.<br>Your real wardrobe turned into daily outfit decisions, local-first on your iPhone.</p>
+
+    <div class="grid">
+      <a class="card" href="./privacy/">
+        <h2>Política de Privacidad · Privacy Policy</h2>
+        <p>Tratamiento local-first, Apple Private Cloud Compute opcional, sincronización y tus controles (ES / EN).</p>
+      </a>
+      <a class="card" href="./terms/">
+        <h2>Términos de Uso · Terms of Use (EULA)</h2>
+        <p>Condiciones de Kumbi, suscripciones Kumbi Pro Mensual/Anual, pase De por vida y EULA de Apple (ES / EN).</p>
+      </a>
+      <a class="card" href="./support/">
+        <h2>Soporte · Support</h2>
+        <p>Preguntas frecuentes, restauración de compras, baja de cuenta y formulario de contacto directo (ES / EN).</p>
+      </a>
+    </div>
+
+    <footer>
+      © 2026 Kumbi (Santiago Balosky). App Store Bundle ID: <code>balosky.notengonadapraponerme</code>.
+    </footer>
+  </main>
+</body>
+</html>

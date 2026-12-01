@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Términos de Uso (EULA) · Terms of Use — Kumbi</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #F6F5F1;
+      --surface: #FFFFFF;
+      --ink: #121316;
+      --muted: #5C5F66;
+      --line: #E2DFD7;
+      --accent: #8A714C;
+      --pill-bg: #EDEAE2;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0C0D10;
+        --surface: #17191F;
+        --ink: #F6F5F1;
+        --muted: #A6A9B2;
+        --line: #282B34;
+        --accent: #D4BF96;
+        --pill-bg: #242730;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; padding: 44px 22px 88px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    .lang-pills { display: flex; gap: 8px; }
+    .pill { padding: 6px 14px; border-radius: 999px; background: var(--pill-bg); color: var(--ink); text-decoration: none; font-size: 13px; font-weight: 600; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(32px, 6vw, 44px); margin: 0 0 6px; }
+    h2 { font-size: 21px; margin-top: 32px; margin-bottom: 10px; }
+    small { color: var(--muted); display: block; margin-bottom: 20px; }
+    .summary { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px; margin: 22px 0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0; }
+    a { color: var(--accent); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="../">← Kumbi</a>
+      <div class="lang-pills">
+        <a class="pill" href="#es">Español</a>
+        <a class="pill" href="#en">English</a>
+      </div>
+    </nav>
+
+    <section id="es" lang="es">
+      <h1>Términos de Uso y Condiciones de Suscripción — Kumbi</h1>
+      <small>Última actualización: 1 de diciembre de 2026</small>
+
+      <div class="summary">
+        Kumbi se distribuye en App Store bajo el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Acuerdo de Licencia de Usuario Final estándar de Apple (Apple Standard EULA)</a>, complementado por las condiciones específicas que se detallan a continuación.
+      </div>
+
+      <h2>1. Servicio y titularidad de tu contenido</h2>
+      <p>Kumbi es un asistente de armario personal para catalogar tus prendas reales, combinar looks y planificar qué ponerte. Conservás todos los derechos sobre tus fotografías, nombres de prendas y conjuntos. Solo debés cargar imágenes sobre las que tengas permiso de uso.</p>
+
+      <h2>2. Nivel gratuito y Kumbi Pro</h2>
+      <ul>
+        <li><strong>Kumbi Gratis:</strong> permite usar el recorrido principal sin cuenta, guardar hasta 30 prendas propias y recibir sugerencias locales en tu iPhone, más un cupo diario gratuito de consultas con Apple Private Cloud Compute si activás esa opción.</li>
+        <li><strong>Kumbi Pro:</strong> desbloquea prendas propias ilimitadas y uso sin tope diario del copiloto Apple Private Cloud Compute y Espejo IA. Si dejás Kumbi Pro en el futuro, todas las prendas y looks que ya guardaste permanecen visibles y utilizables.</li>
+      </ul>
+
+      <h2>3. Condiciones de facturación (App Store In-App Purchase)</h2>
+      <ul>
+        <li><strong>Suscripciones auto-renovables (<code>Kumbi Pro Mensual</code> y <code>Kumbi Pro Anual</code>):</strong> el importe exacto en tu moneda local lo informa Apple antes de confirmar. El pago se carga a tu cuenta de Apple ID al confirmar la compra. La suscripción se renueva automáticamente por el mismo período salvo que desactives la renovación automática al menos 24 horas antes del final del período vigente. Tu cuenta recibirá el cargo de renovación dentro de las 24 horas previas al cierre del período actual.</li>
+        <li><strong>Compra única (<code>Kumbi Pro De por vida / Founder Lifetime</code>):</strong> es una compra integrada no consumible facturada una sola vez a tu Apple ID, sin renovaciones ni cargos periódicos.</li>
+        <li><strong>Gestión, cancelación, restauración y reembolsos:</strong> podés administrar o cancelar suscripciones en cualquier momento desde <em>Ajustes de iOS → Cuenta de Apple → Suscripciones</em>, restaurar compras previas desde el botón <strong>Restaurar compras</strong> dentro de Kumbi y solicitar reembolsos directamente ante Apple en <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a>.</li>
+      </ul>
+
+      <h2>4. Atribuciones de código abierto y datos</h2>
+      <p>El modelo local de detección de cajas de prendas (<code>KumbiGarmentDetector</code>) fue entrenado con Apple Create ML utilizando anotaciones de <em>Fashionpedia</em> (Menglin Jia et al., ECCV 2020, licencia CC BY 4.0) sobre metadatos de imágenes con licencia CC BY 2.0, sin redistribuir fotografías del conjunto de entrenamiento.</p>
+    </section>
+
+    <hr>
+
+    <section id="en" lang="en">
+      <h1>Terms of Use &amp; Subscription Terms — Kumbi</h1>
+      <small>Last updated: December 1, 2026</small>
+
+      <div class="summary">
+        Kumbi is licensed through the App Store under the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard Licensed Application End User License Agreement (EULA)</a>, supplemented by the service terms below.
+      </div>
+
+      <h2>1. Service &amp; User Content Ownership</h2>
+      <p>Kumbi is a personal digital wardrobe assistant designed to help you catalog your clothes, build outfits, and decide what to wear. You retain full ownership of the photos and wardrobe items you add. Only import images you have the right to use.</p>
+
+      <h2>2. Free Tier &amp; Kumbi Pro</h2>
+      <ul>
+        <li><strong>Kumbi Free:</strong> lets you use the core experience without an account, catalog up to 30 owned garments, and get daily on-device outfit suggestions plus a daily allowance of optional Apple Private Cloud Compute requests.</li>
+        <li><strong>Kumbi Pro:</strong> unlocks unlimited owned garments and unlimited daily Apple Private Cloud Compute copilot and Mirror Check features. If a subscription ends, all previously saved garments and outfits remain accessible and usable.</li>
+      </ul>
+
+      <h2>3. Billing Terms (Apple In-App Purchase)</h2>
+      <ul>
+        <li><strong>Auto-Renewable Subscriptions (<code>Kumbi Pro Monthly</code> &amp; <code>Kumbi Pro Yearly</code>):</strong> localized pricing is displayed dynamically by Apple before purchase confirmation. Payment is charged to your Apple ID account at confirmation of purchase. Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period. Your account will be charged for renewal within 24 hours prior to the end of the current billing period.</li>
+        <li><strong>One-Time Unlock (<code>Kumbi Pro Founder Lifetime</code>):</strong> a non-consumable In-App Purchase billed once to your Apple ID with no recurring subscription charges.</li>
+        <li><strong>Management, Cancellation, Restoration &amp; Refunds:</strong> manage or cancel subscriptions anytime in <em>iOS Settings → Apple Account → Subscriptions</em>, restore prior purchases via <strong>Restore Purchases</strong> inside Kumbi, and request refunds directly from Apple at <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a>.</li>
+      </ul>
+
+      <h2>4. Model Attribution</h2>
+      <p>Kumbi's on-device garment bounding-box detector (<code>KumbiGarmentDetector</code>) was trained with Apple Create ML using <em>Fashionpedia</em> annotations (Menglin Jia et al., ECCV 2020, CC BY 4.0) on CC BY 2.0 licensed image metadata; no training photographs are redistributed with the app.</p>
+    </section>
+
+    <footer>
+      <a href="../">Inicio / Home</a> · <a href="../privacy/">Privacidad / Privacy</a> · <a href="../support/">Soporte / Support</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Política de Privacidad · Privacy Policy — Kumbi</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #F6F5F1;
+      --surface: #FFFFFF;
+      --ink: #121316;
+      --muted: #5C5F66;
+      --line: #E2DFD7;
+      --accent: #8A714C;
+      --pill-bg: #EDEAE2;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0C0D10;
+        --surface: #17191F;
+        --ink: #F6F5F1;
+        --muted: #A6A9B2;
+        --line: #282B34;
+        --accent: #D4BF96;
+        --pill-bg: #242730;
+      }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.65; }
+    main { max-width: 780px; margin: 0 auto; padding: 44px 22px 88px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px; }
+    .lang-pills { display: flex; gap: 8px; }
+    .pill { padding: 6px 14px; border-radius: 999px; background: var(--pill-bg); color: var(--ink); text-decoration: none; font-size: 13px; font-weight: 600; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(32px, 6vw, 44px); margin: 0 0 6px; }
+    h2 { font-size: 21px; margin-top: 32px; margin-bottom: 10px; }
+    small { color: var(--muted); display: block; margin-bottom: 20px; }
+    .summary { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px; margin: 22px 0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0; }
+    a { color: var(--accent); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="../">← Kumbi</a>
+      <div class="lang-pills">
+        <a class="pill" href="#es">Español</a>
+        <a class="pill" href="#en">English</a>
+      </div>
+    </nav>
+
+    <section id="es" lang="es">
+      <h1>Política de Privacidad — Kumbi</h1>
+      <small>Última actualización: 1 de diciembre de 2026 · App nativa iOS (`balosky.notengonadapraponerme`)</small>
+
+      <div class="summary">
+        <strong>En breve:</strong> Kumbi funciona primero en tu iPhone (<em>local-first</em>). Podés catalogar tu ropa y armar looks sin crear una cuenta. No vendemos tus datos, no mostramos publicidad y no rastreamos tu actividad entre apps o sitios de terceros. La nube privada de Apple (Apple Private Cloud Compute), la sincronización con cuenta y las métricas anónimas son opcionales y controladas por vos.
+      </div>
+
+      <h2>1. Responsable y alcance</h2>
+      <p>Esta política regula el tratamiento de datos personales en la aplicación nativa <strong>Kumbi</strong> para iOS (incluyendo iPhone e iPhone Duo), su extensión de Widget y su extensión de Compartir, desarrolladas por Santiago Balosky.</p>
+
+      <h2>2. Procesamiento en tu iPhone (sin cuenta)</h2>
+      <ul>
+        <li><strong>Cámara y Fototeca:</strong> Kumbi accede únicamente a las fotos que tomás, seleccionás o autorizás para detectar prendas y posibles looks. La búsqueda de candidatos y el recorte de siluetas ocurren localmente en tu iPhone mediante Apple Vision y Core ML; tu fototeca nunca se sube automáticamente a ningún servidor.</li>
+        <li><strong>Micrófono y Reconocimiento de voz:</strong> en el modo manos libres del Camarín, los comandos cortos de voz se procesan en tu iPhone para girar prendas, fijar capas o guardar un look. No grabamos ni almacenamos clips de voz en servidores.</li>
+        <li><strong>Calendario y Face ID:</strong> si autorizás Calendario, tus eventos se consultan localmente para planificar looks semanales. Si activás el bloqueo con Face ID en Ajustes, la verificación biométrica la ejecuta exclusivamente iOS (Secure Enclave); Kumbi nunca accede a datos biométricos.</li>
+      </ul>
+
+      <h2>3. Apple Private Cloud Compute (opt-in explícito)</h2>
+      <p>En dispositivos compatibles con iOS 27+, podés activar voluntariamente en <strong>Ajustes → Privacidad</strong> el interruptor de <strong>Nube privada de Apple (Apple Private Cloud Compute)</strong> (desactivado por defecto). Cuando está activo y una prenda o consulta de estilismo requiere mayor precisión:</p>
+      <ul>
+        <li>Kumbi detecta y oculta los rostros en tu iPhone antes de enviar el recorte o la imagen.</li>
+        <li>La solicitud se procesa de forma efímera bajo las garantías criptográficas de Apple Private Cloud Compute, sin conservar tus fotos ni entrenar modelos con ellas.</li>
+      </ul>
+
+      <h2>4. Datos recolectados cuando usás cuenta, compras o soporte</h2>
+      <ul>
+        <li><strong>Cuenta opcional y sincronización (Supabase):</strong> si elegís crear cuenta o iniciar sesión para respaldar o sincronizar tu armario, tratamos tu dirección de email, identificador único de usuario (UUID), nombre de perfil opcional y las prendas, imágenes recortadas, looks, agenda e historial de uso que confirmás guardar.</li>
+        <li><strong>Compras integradas (StoreKit 2):</strong> Kumbi Pro (Mensual, Anual y De por vida) se procesa mediante Apple In-App Purchase. Validamos los comprobantes JWS firmados por Apple para habilitar tu acceso y asociarlo opcionalmente a tu cuenta mediante <code>appAccountToken</code>. Nunca recibimos los datos de tu tarjeta de pago.</li>
+        <li><strong>Métricas anónimas opcionales:</strong> solo si otorgás tu consentimiento explícito, registramos conteos y tiempos de acciones de producto y resúmenes agregados de estabilidad (MetricKit) asociados a un UUID aleatorio de instalación no vinculado a tu cuenta. Nunca incluyen fotos, nombres de prendas ni mensajes. Si desactivás esta opción en Ajustes, borramos la cola local y solicitamos la supresión del identificador aleatorio.</li>
+        <li><strong>Soporte:</strong> cuando nos escribís voluntariamente, usamos tu email de respuesta y mensaje únicamente para resolver tu consulta.</li>
+      </ul>
+
+      <h2>5. Proveedores de infraestructura</h2>
+      <ul>
+        <li><strong>Apple Inc.:</strong> sistema operativo iOS, StoreKit 2, CloudKit / SwiftData local mirror y, con tu permiso explícito, Apple Private Cloud Compute.</li>
+        <li><strong>Supabase Inc.:</strong> autenticación opcional, base de datos cifrada en tránsito y reposo, almacenamiento privado de imágenes de armario (<code>clothing-images-private</code>) y funciones de verificación de suscripciones.</li>
+      </ul>
+
+      <h2>6. Retención, controles y eliminación de cuenta</h2>
+      <p>Conservás control permanente desde <strong>Ajustes</strong> dentro de la app:</p>
+      <ul>
+        <li>Podés revocar permisos de cámara, fotos, micrófono, voz o calendario desde Ajustes de iOS, y apagar la nube privada o las métricas en cualquier momento.</li>
+        <li>Podés borrar prendas o looks individuales en cualquier momento.</li>
+        <li><strong>Eliminación total de cuenta:</strong> si iniciaste sesión, podés tocar <strong>Ajustes → Eliminar cuenta</strong>. Esto elimina de forma irreversible tu usuario de autenticación, todos tus archivos en buckets privados de almacenamiento, registros de base de datos, sesión en Keychain y copias locales asociadas en el dispositivo. (Nota: eliminar la cuenta de Kumbi no cancela automáticamente una suscripción activa en Apple; podés gestionarla en <em>Ajustes de iOS → Cuenta de Apple → Suscripciones</em>).</li>
+      </ul>
+
+      <h2>7. Seguridad y menores</h2>
+      <p>Todas las comunicaciones remotas utilizan cifrado HTTPS/TLS 1.2+, tokens almacenados en el Keychain de iOS y control de acceso por fila (RLS). Kumbi no está dirigida a menores de 13 años.</p>
+
+      <h2>8. Contacto</h2>
+      <p>Para consultas sobre privacidad o ejercicio de derechos de acceso, rectificación o supresión, visitá nuestra página de <a href="../support/">Soporte</a> o abrí <strong>Ajustes → Ayuda → Contactar soporte</strong> dentro de Kumbi.</p>
+    </section>
+
+    <hr>
+
+    <section id="en" lang="en">
+      <h1>Privacy Policy — Kumbi</h1>
+      <small>Last updated: December 1, 2026 · Native iOS App (`balosky.notengonadapraponerme`)</small>
+
+      <div class="summary">
+        <strong>In short:</strong> Kumbi is <em>local-first</em> on your iPhone. You can catalog your clothes and build daily outfits without creating an account. We do not sell personal data, show ads, or track you across third-party apps or websites. Apple Private Cloud Compute, cloud account sync, and anonymous diagnostics are strictly optional and controlled by you.
+      </div>
+
+      <h2>1. Controller &amp; Scope</h2>
+      <p>This Privacy Policy governs data handling in the native <strong>Kumbi</strong> iOS app (including iPhone and iPhone Duo), its Home Screen Widget, and its Share Extension, published by Santiago Balosky.</p>
+
+      <h2>2. On-Device Processing (Guest Mode)</h2>
+      <ul>
+        <li><strong>Camera &amp; Photo Library:</strong> Kumbi only accesses photos you take, pick, or authorize to detect garments and outfit candidates. Candidate discovery and background cutouts run locally on your iPhone using Apple Vision and Core ML; your camera roll is never uploaded automatically.</li>
+        <li><strong>Microphone &amp; Speech Recognition:</strong> in the hands-free Dressing Room (Camarín), short voice commands are processed on your iPhone to spin reels, lock pieces, or save an outfit. Voice audio is never uploaded or stored on servers.</li>
+        <li><strong>Calendar &amp; Face ID:</strong> if authorized, calendar events are read locally to help plan weekly outfits. Optional Face ID app lock is handled entirely by iOS LocalAuthentication; Kumbi never receives biometric data.</li>
+      </ul>
+
+      <h2>3. Optional Apple Private Cloud Compute</h2>
+      <p>On compatible iOS 27+ devices, you may explicitly enable <strong>Apple Private Cloud Compute</strong> in <strong>Settings → Privacy</strong> (off by default). When enabled and deeper garment or styling analysis is needed:</p>
+      <ul>
+        <li>Kumbi detects and masks faces on your iPhone before sending the garment image.</li>
+        <li>Requests are processed ephemerally under Apple Private Cloud Compute's cryptographic statelessness guarantees and are never stored or used for training.</li>
+      </ul>
+
+      <h2>4. Data Collected for Optional Accounts, Purchases &amp; Support</h2>
+      <ul>
+        <li><strong>Optional Account Sync (Supabase):</strong> if you sign up or sign in to back up and sync your wardrobe, we process your email address, user UUID, optional display name, and the confirmed garments, cutout images, saved outfits, planner entries, and wear logs you save.</li>
+        <li><strong>In-App Purchases (StoreKit 2):</strong> Kumbi Pro (Monthly, Yearly, and Founder Lifetime) uses Apple In-App Purchase. We verify Apple-signed JWS transactions to unlock entitlements and optionally link them via <code>appAccountToken</code>. We never receive your payment card details.</li>
+        <li><strong>Optional Anonymous Analytics:</strong> only if you explicitly opt in, Kumbi sends anonymized product interaction counts/timings and aggregated MetricKit stability/performance summaries under a random installation UUID unlinked to your identity. Photos, garment names, and chat text are never included. Turning analytics off in Settings clears the local queue and requests deletion of events for that random UUID.</li>
+        <li><strong>Support:</strong> if you submit a support inquiry, we use your reply email and message solely to assist you.</li>
+      </ul>
+
+      <h2>5. Infrastructure Providers</h2>
+      <ul>
+        <li><strong>Apple Inc.:</strong> iOS platform frameworks, StoreKit 2, SwiftData/CloudKit mirror, and (when opted in) Apple Private Cloud Compute.</li>
+        <li><strong>Supabase Inc.:</strong> optional authentication, encrypted database, private wardrobe storage bucket (<code>clothing-images-private</code>), and subscription verification functions.</li>
+      </ul>
+
+      <h2>6. Retention, Controls &amp; Account Deletion</h2>
+      <ul>
+        <li>Revoke Camera, Photos, Microphone, Speech, or Calendar permissions anytime in iOS Settings, and toggle cloud or analytics preferences in Kumbi Settings.</li>
+        <li><strong>Full In-App Account Deletion:</strong> signed-in users can tap <strong>Settings → Delete account</strong> at any time to permanently delete their authentication record, all private storage objects, database rows, Keychain credentials, and device-scoped wardrobe data. (Deleting a Kumbi account does not cancel an active Apple subscription; manage subscriptions in <em>iOS Settings → Apple Account → Subscriptions</em>.)</li>
+      </ul>
+
+      <h2>7. Security &amp; Children</h2>
+      <p>All network traffic uses HTTPS/TLS 1.2+, tokens are stored in the iOS Keychain, and database tables enforce Row-Level Security (RLS). Kumbi is not directed to children under 13.</p>
+
+      <h2>8. Contact</h2>
+      <p>For privacy questions or data requests, visit our <a href="../support/">Support page</a> or open <strong>Settings → Help → Contact support</strong> inside Kumbi.</p>
+    </section>
+
+    <footer>
+      <a href="../">Inicio / Home</a> · <a href="../terms/">Términos / Terms</a> · <a href="../support/">Soporte / Support</a>
+    </footer>
+  </main>
+</body>
+</html>
