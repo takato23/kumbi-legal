@@ -61,7 +61,7 @@
       <small>Última actualización: 1 de diciembre de 2026 · App nativa iOS (`balosky.notengonadapraponerme`)</small>
 
       <div class="summary">
-        <strong>En breve:</strong> Kumbi funciona primero en tu iPhone (<em>local-first</em>). Podés catalogar tu ropa y armar looks sin crear una cuenta. No vendemos tus datos, no mostramos publicidad y no rastreamos tu actividad entre apps o sitios de terceros. La nube privada de Apple (Apple Private Cloud Compute), la sincronización con cuenta y las métricas anónimas son opcionales y controladas por vos.
+        <strong>En breve:</strong> Kumbi funciona en tu iPhone (<em>100 % local-first</em>) sin cuentas ni servidores propios de almacenamiento. No vendemos tus datos, no mostramos publicidad y no rastreamos tu actividad entre apps o sitios de terceros. La nube privada de Apple (Apple Private Cloud Compute) es opcional, está desactivada por defecto y es controlada exclusivamente por vos.
       </div>
 
       <h2>1. Responsable y alcance</h2>
@@ -81,26 +81,24 @@
         <li>La solicitud se procesa de forma efímera bajo las garantías criptográficas de Apple Private Cloud Compute, sin conservar tus fotos ni entrenar modelos con ellas.</li>
       </ul>
 
-      <h2>4. Datos recolectados cuando usás cuenta, compras o soporte</h2>
+      <h2>4. Compras integradas y soporte</h2>
       <ul>
-        <li><strong>Cuenta opcional y sincronización (Supabase):</strong> si elegís crear cuenta o iniciar sesión para respaldar o sincronizar tu armario, tratamos tu dirección de email, identificador único de usuario (UUID), nombre de perfil opcional y las prendas, imágenes recortadas, looks, agenda e historial de uso que confirmás guardar.</li>
-        <li><strong>Compras integradas (StoreKit 2):</strong> Kumbi Pro (Mensual, Anual y De por vida) se procesa mediante Apple In-App Purchase. Validamos los comprobantes JWS firmados por Apple para habilitar tu acceso y asociarlo opcionalmente a tu cuenta mediante <code>appAccountToken</code>. Nunca recibimos los datos de tu tarjeta de pago.</li>
-        <li><strong>Métricas anónimas opcionales:</strong> solo si otorgás tu consentimiento explícito, registramos conteos y tiempos de acciones de producto y resúmenes agregados de estabilidad (MetricKit) asociados a un UUID aleatorio de instalación no vinculado a tu cuenta. Nunca incluyen fotos, nombres de prendas ni mensajes. Si desactivás esta opción en Ajustes, borramos la cola local y solicitamos la supresión del identificador aleatorio.</li>
-        <li><strong>Soporte:</strong> cuando nos escribís voluntariamente, usamos tu email de respuesta y mensaje únicamente para resolver tu consulta.</li>
+        <li><strong>Sin cuentas ni base de datos externa:</strong> Kumbi no requiere registro, email ni contraseña. Tus prendas, imágenes recortadas, looks guardados, agenda e historial de uso viven localmente en el almacenamiento privado de tu iPhone y su App Group para Widgets y Atajos.</li>
+        <li><strong>Compras integradas (StoreKit 2):</strong> Kumbi Pro (Mensual, Anual y De por vida) se procesa exclusivamente mediante Apple In-App Purchase. Tu dispositivo valida los comprobantes firmados por Apple directamente con App Store y permite recuperarlos con <em>Restaurar compras</em> usando tu Apple ID. Nunca recibimos datos de pago ni identificadores personales.</li>
+        <li><strong>Soporte:</strong> si nos escribís voluntariamente por correo electrónico, usamos tu dirección de respuesta y mensaje únicamente para asistirte.</li>
       </ul>
 
-      <h2>5. Proveedores de infraestructura</h2>
+      <h2>5. Infraestructura tecnológica</h2>
       <ul>
-        <li><strong>Apple Inc.:</strong> sistema operativo iOS, StoreKit 2, CloudKit / SwiftData local mirror y, con tu permiso explícito, Apple Private Cloud Compute.</li>
-        <li><strong>Supabase Inc.:</strong> autenticación opcional, base de datos cifrada en tránsito y reposo, almacenamiento privado de imágenes de armario (<code>clothing-images-private</code>) y funciones de verificación de suscripciones.</li>
+        <li><strong>Apple Inc.:</strong> sistema operativo iOS, Apple Vision, Core ML, Foundation Models en el dispositivo, StoreKit 2 y, únicamente cuando activás el permiso explícito en Ajustes, Apple Private Cloud Compute.</li>
       </ul>
 
-      <h2>6. Retención, controles y eliminación de cuenta</h2>
-      <p>Conservás control permanente desde <strong>Ajustes</strong> dentro de la app:</p>
+      <h2>6. Retención y control de tus datos</h2>
+      <p>Conservás control permanente desde tu iPhone y desde <strong>Ajustes</strong> dentro de la app:</p>
       <ul>
-        <li>Podés revocar permisos de cámara, fotos, micrófono, voz o calendario desde Ajustes de iOS, y apagar la nube privada o las métricas en cualquier momento.</li>
-        <li>Podés borrar prendas o looks individuales en cualquier momento.</li>
-        <li><strong>Eliminación total de cuenta:</strong> si iniciaste sesión, podés tocar <strong>Ajustes → Eliminar cuenta</strong>. Esto elimina de forma irreversible tu usuario de autenticación, todos tus archivos en buckets privados de almacenamiento, registros de base de datos, sesión en Keychain y copias locales asociadas en el dispositivo. (Nota: eliminar la cuenta de Kumbi no cancela automáticamente una suscripción activa en Apple; podés gestionarla en <em>Ajustes de iOS → Cuenta de Apple → Suscripciones</em>).</li>
+        <li>Podés revocar permisos de cámara, fotos, micrófono, voz o calendario desde Ajustes de iOS y desactivar la nube privada de Apple en cualquier momento.</li>
+        <li>Podés borrar prendas o looks individuales cuando quieras, o eliminar la totalidad de tu armario local desinstalando la aplicación de tu iPhone.</li>
+        <li>Para gestionar o cancelar una suscripción activa de Kumbi Pro, abrí <em>Ajustes de iOS → Cuenta de Apple → Suscripciones</em>.</li>
       </ul>
 
       <h2>7. Seguridad y menores</h2>
@@ -117,7 +115,7 @@
       <small>Last updated: December 1, 2026 · Native iOS App (`balosky.notengonadapraponerme`)</small>
 
       <div class="summary">
-        <strong>In short:</strong> Kumbi is <em>local-first</em> on your iPhone. You can catalog your clothes and build daily outfits without creating an account. We do not sell personal data, show ads, or track you across third-party apps or websites. Apple Private Cloud Compute, cloud account sync, and anonymous diagnostics are strictly optional and controlled by you.
+        <strong>In short:</strong> Kumbi is <em>100% local-first</em> on your iPhone with no user accounts and no developer cloud databases. We do not sell personal data, show ads, or track you across third-party apps or websites. Apple Private Cloud Compute is optional, off by default, and controlled solely by you.
       </div>
 
       <h2>1. Controller &amp; Scope</h2>
@@ -137,24 +135,23 @@
         <li>Requests are processed ephemerally under Apple Private Cloud Compute's cryptographic statelessness guarantees and are never stored or used for training.</li>
       </ul>
 
-      <h2>4. Data Collected for Optional Accounts, Purchases &amp; Support</h2>
+      <h2>4. In-App Purchases &amp; Support</h2>
       <ul>
-        <li><strong>Optional Account Sync (Supabase):</strong> if you sign up or sign in to back up and sync your wardrobe, we process your email address, user UUID, optional display name, and the confirmed garments, cutout images, saved outfits, planner entries, and wear logs you save.</li>
-        <li><strong>In-App Purchases (StoreKit 2):</strong> Kumbi Pro (Monthly, Yearly, and Founder Lifetime) uses Apple In-App Purchase. We verify Apple-signed JWS transactions to unlock entitlements and optionally link them via <code>appAccountToken</code>. We never receive your payment card details.</li>
-        <li><strong>Optional Anonymous Analytics:</strong> only if you explicitly opt in, Kumbi sends anonymized product interaction counts/timings and aggregated MetricKit stability/performance summaries under a random installation UUID unlinked to your identity. Photos, garment names, and chat text are never included. Turning analytics off in Settings clears the local queue and requests deletion of events for that random UUID.</li>
-        <li><strong>Support:</strong> if you submit a support inquiry, we use your reply email and message solely to assist you.</li>
+        <li><strong>No Accounts or External Wardrobe Servers:</strong> Kumbi requires no sign-up, email, or password. Your confirmed garments, cutout images, saved outfits, planner entries, and wear logs stay locally in your iPhone's private container and App Group for Widgets and Shortcuts.</li>
+        <li><strong>In-App Purchases (StoreKit 2):</strong> Kumbi Pro (Monthly, Yearly, and Founder Lifetime) uses Apple In-App Purchase. Apple-signed transactions are verified directly on your device and can be recovered via <em>Restore Purchases</em> using your Apple ID. We never receive payment card details or personal identifiers.</li>
+        <li><strong>Support:</strong> if you email us voluntarily, we use your reply address and message solely to assist you.</li>
       </ul>
 
-      <h2>5. Infrastructure Providers</h2>
+      <h2>5. Platform Infrastructure</h2>
       <ul>
-        <li><strong>Apple Inc.:</strong> iOS platform frameworks, StoreKit 2, SwiftData/CloudKit mirror, and (when opted in) Apple Private Cloud Compute.</li>
-        <li><strong>Supabase Inc.:</strong> optional authentication, encrypted database, private wardrobe storage bucket (<code>clothing-images-private</code>), and subscription verification functions.</li>
+        <li><strong>Apple Inc.:</strong> iOS platform frameworks, Apple Vision, Core ML, on-device Foundation Models, StoreKit 2, and (only when explicitly opted in) Apple Private Cloud Compute.</li>
       </ul>
 
-      <h2>6. Retention, Controls &amp; Account Deletion</h2>
+      <h2>6. Retention &amp; Data Controls</h2>
       <ul>
-        <li>Revoke Camera, Photos, Microphone, Speech, or Calendar permissions anytime in iOS Settings, and toggle cloud or analytics preferences in Kumbi Settings.</li>
-        <li><strong>Full In-App Account Deletion:</strong> signed-in users can tap <strong>Settings → Delete account</strong> at any time to permanently delete their authentication record, all private storage objects, database rows, Keychain credentials, and device-scoped wardrobe data. (Deleting a Kumbi account does not cancel an active Apple subscription; manage subscriptions in <em>iOS Settings → Apple Account → Subscriptions</em>.)</li>
+        <li>Revoke Camera, Photos, Microphone, Speech, or Calendar permissions anytime in iOS Settings, and toggle Apple Private Cloud Compute off anytime in Kumbi Settings.</li>
+        <li>Delete individual garments or saved looks inside Kumbi at any time, or remove all local app data by deleting Kumbi from your iPhone.</li>
+        <li>Manage or cancel active Kumbi Pro subscriptions in <em>iOS Settings → Apple Account → Subscriptions</em>.</li>
       </ul>
 
       <h2>7. Security &amp; Children</h2>
